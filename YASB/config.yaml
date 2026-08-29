@@ -474,6 +474,9 @@ widgets:
       label: "<span>\U000f0e09</span>"
       image_path: "C:\\Your\\Path\\to\\Wallpapers"
       tooltip: false
+      engine:
+        enabled: true
+        animation: "slide_top"
       run_after:
         - "powershell.exe -ExecutionPolicy Bypass -NoProfile -WindowStyle Hidden -Command \"& { . $PROFILE; wallpaper '{image}' -Force }\""
       gallery:
